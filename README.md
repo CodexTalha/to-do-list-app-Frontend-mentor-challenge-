@@ -29,14 +29,7 @@ npm run dev
 
 Use this independent version for Frontend Mentor. It is built with plain HTML, CSS, and JavaScript: no React and no build tool. It includes a refreshed responsive design, task progress, add/edit/delete, completion, filters, dark mode, drag-and-drop, local storage, and undo after deletion.
 
-Open `frontend-mentor/index.html` directly, or run a local static server from the `frontend-mentor` folder. For example:
-
-```bash
-cd frontend-mentor
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
+Open `frontend-mentor/index.html` in your browser, or use the VS Code **Live Server** extension and choose **Open with Live Server** for that file. No install or build step is required for this version.
 
 The README inside each folder has its own feature list, setup notes, screenshots, and submission details.
 

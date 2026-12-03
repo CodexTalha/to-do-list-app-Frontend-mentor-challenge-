@@ -38,13 +38,7 @@
 
 ## Run locally
 
-Open `index.html` directly or serve this folder with any static web server. For example, from this folder run:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
+Open `index.html` directly in your browser, or use the VS Code **Live Server** extension and choose **Open with Live Server**. No install or build step is required.
 
 ## Frontend Mentor submission details
 
