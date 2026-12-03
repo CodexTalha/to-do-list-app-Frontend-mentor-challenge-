@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f8fa" />
+    <meta name="description" content="A thoughtful, responsive to-do list built with HTML, CSS, and JavaScript." />
+    <title>Todo — make room for what matters</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#top" aria-label="Todo home"><span class="brand-mark">✓</span>daylight<span class="brand-period">.</span></a>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+          <img src="./images/icon-moon.svg" alt="" />
+        </button>
+      </header>
+
+      <section class="intro" id="top" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="live-dot"></span> YOUR SPACE, AT YOUR PACE</p>
+        <h1 id="page-title">Make room for<br /><span>what matters.</span></h1>
+        <p class="intro-copy">A little clarity can change the whole day.<br class="desktop-break" /> Start with one thing.</p>
+      </section>
+
+      <section class="todo-panel" aria-label="Your to-do list">
+        <form class="composer" id="todo-form">
+          <span class="composer-spark" aria-hidden="true">✳</span>
+          <label class="visually-hidden" for="todo-input">Add a task</label>
+          <input id="todo-input" type="text" maxlength="120" placeholder="What would you like to get done?" autocomplete="off" />
+          <button class="add-button" type="submit"><span>＋</span><span class="add-label">Add task</span></button>
+        </form>
+
+        <div class="overview">
+          <div><span class="overview-label">TODAY'S PROGRESS</span><strong id="progress-label">0 of 0 complete</strong></div>
+          <div class="progress-track" role="progressbar" aria-label="Tasks completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div>
+        </div>
+
+        <div class="list-heading">
+          <div><h2>Your list</h2><span class="task-count" id="task-count">0 tasks</span></div>
+          <button class="clear-button" id="clear-completed" type="button">Clear completed</button>
+        </div>
+
+        <ul class="todo-list" id="todo-list" aria-live="polite"></ul>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">✧</span>
+          <strong id="empty-title">A fresh start.</strong>
+          <span id="empty-copy">Add a task above and make today yours.</span>
+        </div>
+
+        <footer class="panel-footer">
+          <span class="items-left"><strong id="items-left">0</strong> left to do</span>
+          <nav class="filters" aria-label="Filter tasks">
+            <button type="button" data-filter="all" class="filter-button is-active" aria-pressed="true">All</button>
+            <button type="button" data-filter="active" class="filter-button" aria-pressed="false">Active</button>
+            <button type="button" data-filter="completed" class="filter-button" aria-pressed="false">Done</button>
+          </nav>
+          <span class="drag-hint"><span aria-hidden="true">⠿</span> Drag to reorder</span>
+        </footer>
+      </section>
+
+      <p class="closing-note">Small steps still move you forward <span aria-hidden="true">✦</span></p>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="toast-message">Task removed</span><button id="undo-delete" type="button">Undo</button></div>
+  </body>
+</html>
