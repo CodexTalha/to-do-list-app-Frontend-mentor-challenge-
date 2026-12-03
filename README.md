@@ -1,41 +1,50 @@
 <div align="center">
 
-# Two Todo Projects
+# Daylight Todo
 
-**One assignment. One Frontend Mentor build. Two independent implementations.**
+### A calmer, more considered way to organize your day.
 
-This repository now keeps the React assignment and the traditional HTML/CSS/JavaScript challenge in separate folders. Each project has its own README and can be run on its own.
+**Frontend Mentor Todo App** · HTML · CSS · JavaScript
 
 </div>
 
-| Project | Stack | Open |
-| --- | --- | --- |
-| **React assignment** | React · JSX · Vite · CSS | [`assignment-react/`](./assignment-react/) |
-| **Frontend Mentor** | HTML · CSS · Vanilla JavaScript | [`frontend-mentor/`](./frontend-mentor/) |
+## Preview
 
-## Choose a project
+<div align="center">
 
-### Assignment 3 — React DOM Project
+![Daylight Todo app preview](./screenshots/daylight-desktop.png)
 
-Use this version for the course assignment. It demonstrates functional React components, `useState`, dynamic JSX, and React event handlers. It includes add, edit, delete, completion, filters, theme selection, and drag-and-drop.
+</div>
 
-```bash
-cd assignment-react
-npm install
-npm run dev
-```
+## Features
 
-### Frontend Mentor — Todo App
+- Add, complete, edit, and delete tasks
+- Undo the most recent deletion
+- Filter tasks by All, Active, and Done
+- See completion progress update as you work
+- Clear completed tasks
+- Drag and drop to reorder the list
+- Switch between light and dark themes
+- Keep tasks and theme preferences in local storage
+- Responsive desktop and mobile layouts
+- Keyboard accessible buttons and visible focus states
 
-Use this independent version for Frontend Mentor. It is built with plain HTML, CSS, and JavaScript: no React and no build tool. It includes a refreshed responsive design, task progress, add/edit/delete, completion, filters, dark mode, drag-and-drop, local storage, and undo after deletion.
+## Built with
 
-Open `frontend-mentor/index.html` in your browser, or use the VS Code **Live Server** extension and choose **Open with Live Server** for that file. No install or build step is required for this version.
+- Semantic HTML
+- CSS custom properties, grid/flex layouts, and responsive media queries
+- Vanilla JavaScript modules through a deferred script
+- Browser `localStorage` (no framework, dependencies, or build step)
 
-The README inside each folder has its own feature list, setup notes, screenshots, and submission details.
+## Run locally
 
-## Repository structure
+Open `index.html` directly in your browser, or use the VS Code **Live Server** extension and choose **Open with Live Server**. No install or build step is required.
 
-```text
-assignment-react/   React course assignment and its assets
-frontend-mentor/    Standalone HTML/CSS/JavaScript challenge
-```
+## Frontend Mentor submission details
+
+- **Solution title:** Responsive Todo App with HTML, CSS & JavaScript
+- **Repository URL:** https://github.com/CodexTalha/to-do-list-app-Frontend-mentor-challenge-
+- **Live site URL:** Add the public deployment URL after hosting this folder.
+- **Tools / approaches:** Responsive Design, localStorage, CSS custom properties, Drag and Drop API
+
+For a quick deployment, import this repository to Netlify or Vercel and use the repository root as the publish/output directory. Paste the resulting public URL into Frontend Mentor's Live site URL field.
